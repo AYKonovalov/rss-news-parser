@@ -30,4 +30,5 @@ class NewsDto {
     public function getSource(): string{
         return $this->source;
     }
+    //закомитеть ток это
 }
