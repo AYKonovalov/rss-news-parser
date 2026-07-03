@@ -1,0 +1,18 @@
+# Игнорируем всё
+/*
+
+# Но не игнорируем эти файлы
+!.gitignore
+!testApi.php
+!src/
+!src/dto/
+!src/dto/NewsDto.php
+!composer.json
+!README.md
+
+# Игнорируем стандартные папки Symfony
+/vendor/
+/var/
+/bin/
+/config/
+/public/
